@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://datascienceibm23-glitch.github.io/smart-reset-hub/sitemap.xml
