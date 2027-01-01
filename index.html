@@ -392,6 +392,11 @@
       .hero-break { display: none; }
       .hero-photo.kitchen img { object-position: 50% 0%; }
     }
+    .compare-strip { padding: 28px 0 4px; }
+    .compare-box { display: grid; grid-template-columns: 1fr; gap: 18px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+    .compare-links h2, .watch-row h2 { font-size: 1.35rem; margin-bottom: 8px; }
+    .compare-links a, .watch-row a { display: block; font-weight: 700; padding: 6px 0; }
+    @media (min-width: 760px) { .compare-box { grid-template-columns: 1fr 1fr; gap: 28px; } }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -465,6 +470,24 @@
             <div><h3>Honest skip-if notes</h3><p>Every pick tells you who it's best for and when you might want something else.</p></div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section class="compare-strip" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="compare-box">
+          <div class="compare-links">
+            <h2 id="compare-title">Compare before you buy</h2>
+            <a href="compare/ninja-crispi-vs-cosori.html">Ninja Crispi vs Cosori: which air fryer fits your kitchen?</a>
+            <a href="compare/glass-vs-plastic-meal-prep-containers.html">Glass vs plastic meal prep containers</a>
+          </div>
+          <div class="watch-row">
+            <h2 id="watch-title">Watch on YouTube</h2>
+            <a href="https://youtu.be/C2x9ltb33nA" target="_blank" rel="noopener">Video #1: Kitchen &amp; meal prep<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://youtu.be/T0tswbHdWF0" target="_blank" rel="noopener">Video #2: Small-space home gym<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://www.youtube.com/@SmartResetHub" target="_blank" rel="noopener">Smart Reset Hub channel<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
